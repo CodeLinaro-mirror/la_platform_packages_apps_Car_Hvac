@@ -442,6 +442,8 @@ public class HvacController extends Service {
                         CarHvacManager.ID_ZONED_TEMP_SETPOINT, zone);
             } catch (android.car.CarNotConnectedException e) {
                 Log.e(TAG, "Car not connected in isTemperatureControlAvailable");
+            } catch (Exception e) {
+                Log.e(TAG, "Error while checking temperature control availability", e);
             }
         }
 
@@ -596,6 +598,8 @@ public class HvacController extends Service {
                                 CarHvacManager.ID_ZONED_FAN_SPEED_SETPOINT, zone);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setFanSpeed");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting fan speed", e);
                     }
                 }
                 return null;
@@ -648,6 +652,8 @@ public class HvacController extends Service {
                                 CarHvacManager.ID_WINDOW_DEFROSTER_ON, zone, state);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setDeforsterState");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting defroster state", e);
                     }
                 }
                 return null;
@@ -683,6 +689,8 @@ public class HvacController extends Service {
                                 SEAT_ALL, state);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setAcState");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting AC state", e);
                     }
                 }
                 return null;
@@ -740,6 +748,8 @@ public class HvacController extends Service {
                                 CarHvacManager.ID_ZONED_FAN_DIRECTION, zone, direction);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setAirflowIndex");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting airflow index", e);
                     }
                 }
                 return null;
@@ -778,6 +788,8 @@ public class HvacController extends Service {
                                 SEAT_ALL, state);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setAcState");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting air circulation", e);
                     }
                 }
                 return null;
@@ -800,6 +812,8 @@ public class HvacController extends Service {
                                 SEAT_ALL, state);
                     } catch (android.car.CarNotConnectedException e) {
                         Log.e(TAG, "Car not connected in setAutoModeState");
+                    } catch (Exception e) {
+                        Log.e(TAG, "Error while setting auto mode state", e);
                     }
                 }
                 return null;
